@@ -1,0 +1,49 @@
+{
+  "source": "ella-push.png",
+  "sourceWidth": 221,
+  "sourceHeight": 235,
+  "parts": {
+    "cape": {
+      "left": 0,
+      "top": 56,
+      "width": 126,
+      "height": 150
+    },
+    "far-arm": {
+      "left": 102,
+      "top": 66,
+      "width": 52,
+      "height": 46
+    },
+    "far-leg": {
+      "left": 0,
+      "top": 138,
+      "width": 110,
+      "height": 97
+    },
+    "torso": {
+      "left": 54,
+      "top": 64,
+      "width": 116,
+      "height": 136
+    },
+    "near-leg": {
+      "left": 104,
+      "top": 136,
+      "width": 68,
+      "height": 99
+    },
+    "near-arm": {
+      "left": 126,
+      "top": 62,
+      "width": 95,
+      "height": 62
+    },
+    "head": {
+      "left": 56,
+      "top": 0,
+      "width": 148,
+      "height": 104
+    }
+  }
+}
