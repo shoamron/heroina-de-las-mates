@@ -1,0 +1,55 @@
+{
+  "source": "dragon-roar.png",
+  "sourceWidth": 214,
+  "sourceHeight": 151,
+  "parts": {
+    "far-wing": {
+      "left": 0,
+      "top": 0,
+      "width": 70,
+      "height": 80
+    },
+    "tail": {
+      "left": 0,
+      "top": 92,
+      "width": 38,
+      "height": 44
+    },
+    "back-leg": {
+      "left": 12,
+      "top": 106,
+      "width": 56,
+      "height": 45
+    },
+    "body": {
+      "left": 0,
+      "top": 18,
+      "width": 172,
+      "height": 133
+    },
+    "front-leg": {
+      "left": 122,
+      "top": 86,
+      "width": 64,
+      "height": 65
+    },
+    "head": {
+      "left": 90,
+      "top": 0,
+      "width": 124,
+      "height": 90
+    },
+    "jaw": {
+      "left": 126,
+      "top": 54,
+      "width": 78,
+      "height": 58
+    },
+    "near-wing": {
+      "left": 44,
+      "top": 0,
+      "width": 48,
+      "height": 82
+    }
+  }
+}
